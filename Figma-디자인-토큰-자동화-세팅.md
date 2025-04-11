@@ -1,6 +1,6 @@
 [Tokens Studio For Figma](https://www.figma.com/community/plugin/843461159747178978/tokens-studio-for-figma)  
 
-https://www.figma.com/design/Ys6HcFoAoKfsHZZSEoniqw/Tokens-Studio-for-Figma--Onboarding--Copy-?node-id=0-1&p=f&t=XJ4iNpKKaB6Crcf8-0
+https://www.figma.com/design/dtXzs5Lylx8OgQJQDLpPAz/Tokens-Studio-for-Figma--Onboarding--korea---Community-?node-id=0-1&p=f&t=nqYDrO3g9NOfEypo-0
 
 
 ### Tokens Studio 와 GitHub Actions

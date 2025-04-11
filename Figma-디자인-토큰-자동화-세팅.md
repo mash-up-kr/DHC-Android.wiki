@@ -17,7 +17,9 @@ https://www.figma.com/design/dtXzs5Lylx8OgQJQDLpPAz/Tokens-Studio-for-Figma--Onb
 
 **Token Transformer로 변환하기**(https://www.npmjs.com/package/token-transformer)
 -> designTokens.json 파일의 global 키 값을 참조하여 Token Transformer를 사용해 1차 변환을 수행한다.
-->
+
+CSS, SCSS를 사용하고 있다면 [스타일 딕셔너리](https://amzn.github.io/style-dictionary/#/quick_start)
+CSS-in-JS를 사용한다면 [Token Transformer](https://www.npmjs.com/package/token-transformer) 를 통해 변환
 
 
 

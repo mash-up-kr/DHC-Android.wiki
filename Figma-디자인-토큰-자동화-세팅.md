@@ -15,11 +15,19 @@ https://www.figma.com/design/dtXzs5Lylx8OgQJQDLpPAz/Tokens-Studio-for-Figma--Onb
 
 ***
 
-**Token Transformer로 변환하기**(https://www.npmjs.com/package/token-transformer)
+하지만, Android 플랫폼에 맞는 형식이 아니기 때문에 Transform 하는 과정이 필요!
+두가지 툴을 보통쓰는데..
+1. Token Transformer로 변환하기 (https://github.com/lukasoppermann/design-token-transformer)
+2. Style-dictionary (https://amzn.github.io/style-dictionary/#/quick_start)
+
+🧐 **어떤걸 써야할까? **
+- 기존 xml이었다면 Style-dictionary를 사용해야하지만, Compose는 코드 형식이기 때문에 Token Transformer로 가능하고 
+Token Transformer가 가볍고 더 유연하게 쓸 수 있기 때문에 Token Transformer로 도전.
+
+
+[***Token Transformer로 변환하기***](https://www.npmjs.com/package/token-transformer)  
 -> designTokens.json 파일의 global 키 값을 참조하여 Token Transformer를 사용해 1차 변환을 수행한다.
 
-CSS, SCSS를 사용하고 있다면 [스타일 딕셔너리](https://amzn.github.io/style-dictionary/#/quick_start)
-CSS-in-JS를 사용한다면 [Token Transformer](https://www.npmjs.com/package/token-transformer) 를 통해 변환
 
 
 

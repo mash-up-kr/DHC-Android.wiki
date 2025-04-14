@@ -29,6 +29,8 @@ Token Transformer가 가볍고 더 유연하게 쓸 수 있기 때문에 Token T
 -> designTokens.json 파일의 global 키 값을 참조하여 Token Transformer를 사용해 1차 변환을 수행한다.
 
 
+**Style-Dictionary 세팅하기**
+1.npm 설치
 
 
 **Reference**

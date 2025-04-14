@@ -129,7 +129,12 @@ _Figma에서 추출한 json 파일 예시_
 데이터가 생성된다.
 
 
+***
+이 과정들을 Github Action을 이용하여 자동화 해보자.
 
+
+
+***
 
 **Reference**
 https://www.heesoo-log.com/log/tech/token-studio-github-actions
